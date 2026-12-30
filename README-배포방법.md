@@ -4,7 +4,7 @@
 - 라이브: `https://guide-note-kr.github.io/wongwang-chimhyangdan-price/`
 - 전용 링크: `https://replyalba.com/pt/UT8p4DN6aP` (메인 CTA 1곳 + 모바일 하단 고정 바 1곳 = 정확히 2곳)
 - 서치 콘솔 메타태그: `google-site-verification` = `gSHnHqK6jWGvQcONw7uMDqpjlYT5AGxXFYy00ISs0lw`
-- 구성: `index.html`(단일 파일, 외부 요청 0), `robots.txt`, `sitemap.xml`
+- 구성: `index.html`, `images/wongwang-01.webp`~`wongwang-05.webp`(실사 사진 5장, 같은 도메인 상대경로·외부 요청 0), `robots.txt`, `sitemap.xml`
 
 ## 배포 순서
 1. `git push -u origin main`
